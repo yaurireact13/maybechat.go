@@ -1,0 +1,8 @@
+# FACE ID LOGIN - backend (Python 3.10 - 3.13, Windows / Linux / macOS)
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+opencv-python>=4.9        # incluye FaceDetectorYN (YuNet) y FaceRecognizerSF (SFace)
+numpy>=1.26
+argon2-cffi>=23.1         # hash de contraseñas Argon2id
+cryptography>=42          # AES-256-GCM para embeddings y certificado HTTPS local

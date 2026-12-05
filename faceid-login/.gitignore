@@ -1,0 +1,9 @@
+backend/.venv/
+backend/data/
+backend/models/*.onnx
+backend/models/*.part
+**/__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+*.log
