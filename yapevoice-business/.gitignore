@@ -1,0 +1,14 @@
+# Gradle / Android Studio
+.gradle/
+build/
+/local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Firmas: NUNCA subir llaves ni contraseñas
+keystore.properties
+*.jks
+*.keystore
